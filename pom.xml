@@ -64,7 +64,7 @@ under the License.
   <properties>
     <javaVersion>8</javaVersion>
     <mdoVersion>2.2.0</mdoVersion>
-    <mavenVersion>3.2.5</mavenVersion>
+    <mavenVersion>3.8.1</mavenVersion>
     <slf4jVersion>1.7.5</slf4jVersion>
     <mavenFilteringVersion>3.3.0</mavenFilteringVersion>
     <mavenArchiverVersion>3.6.0</mavenArchiverVersion>
@@ -155,7 +155,7 @@ under the License.
     <dependency>
       <groupId>commons-io</groupId>
       <artifactId>commons-io</artifactId>
-      <version>2.11.0</version>
+      <version>2.14.0</version>
     </dependency>
     <dependency>
       <groupId>org.apache.maven.shared</groupId>
@@ -170,7 +170,7 @@ under the License.
     <dependency>
       <groupId>org.codehaus.plexus</groupId>
       <artifactId>plexus-archiver</artifactId>
-      <version>4.6.0</version>
+      <version>4.8.0</version>
     </dependency>
     <dependency>
       <groupId>org.apache.maven</groupId>
@@ -181,7 +181,7 @@ under the License.
     <dependency>
       <groupId>org.codehaus.plexus</groupId>
       <artifactId>plexus-utils</artifactId>
-      <version>3.5.1</version>
+      <version>3.6.1</version>
     </dependency>
 
     <!-- Test -->
@@ -381,7 +381,7 @@ under the License.
               <dependency>
                 <groupId>org.apache.commons</groupId>
                 <artifactId>commons-compress</artifactId>
-                <version>1.21</version>
+                <version>1.26.0</version>
               </dependency>
               <dependency>
                 <groupId>com.github.luben</groupId>
